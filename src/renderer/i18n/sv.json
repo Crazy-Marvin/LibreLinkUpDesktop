@@ -74,5 +74,10 @@
     "Max Value": "Högsta värde",
     "Enter Value": "Ange värde",
     "Apply Changes": "Applicera ändringar",
-    "Show glucose values in tray": "Systemfält"
+    "Show glucose values in tray": "Systemfält",
+    "Autostart on login": "Autostart vid inloggning",
+    "sensorConnectionLostWithAge": "Anslutningen till sensor kan ha gått förlorad. Inget nytt värde för {{age}}.",
+    "sensorConnectionLostUnknownAge": "Anslutningen till sensorn kan ha gått förlorad. Inget nytt värde finns tillgängligt.",
+    "unableToFetchGlucoseData": "Det går inte att hämta glukosdata. Försök igen.",
+    "failedToLoadGlucoseData": "Misslyckades med att ladda glukosdata. Kontrollera din anslutning."
 }
