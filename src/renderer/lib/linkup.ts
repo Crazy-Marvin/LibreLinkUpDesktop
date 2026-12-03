@@ -127,8 +127,6 @@ export async function getAuthToken(request: LoginAttemptRequest): Promise<{
     console.log("Unable to get the token: ", error);
     throw error;
   }
-
-  return null;
 }
 
 const getApiErrorMessage = (
