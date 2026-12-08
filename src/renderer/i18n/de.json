@@ -74,5 +74,10 @@
     "Bengali": "Bengalisch",
     "Japanese": "Japanisch",
     "Chinese": "Chinesisch",
-    "Show glucose values in tray": "Tray"
+    "Show glucose values in tray": "Tray",
+    "Autostart on login": "Automatischer Start bei der Anmeldung",
+    "sensorConnectionLostWithAge": "Die Verbindung zum Sensor ist möglicherweise unterbrochen. Kein neuer Wert für {{age}}.",
+    "sensorConnectionLostUnknownAge": "Die Verbindung zum Sensor ist möglicherweise unterbrochen. Es liegt kein neuer Wert vor.",
+    "unableToFetchGlucoseData": "Die Glukosedaten konnten nicht abgerufen werden. Bitte versuchen Sie es erneut.",
+    "failedToLoadGlucoseData": "Die Glukosedaten konnten nicht geladen werden. Bitte überprüfen Sie Ihre Verbindung."
 }
