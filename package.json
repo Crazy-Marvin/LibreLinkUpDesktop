@@ -85,7 +85,7 @@
     "@radix-ui/react-select": "^2.4.1",
     "@radix-ui/react-separator": "^1.2.0",
     "@radix-ui/react-slot": "^1.5.0",
-    "axios": "^1.21.0",
+    "axios": "^1.22.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "crypto-js": "^4.2.0",
